@@ -1,4 +1,4 @@
-/*
+/* 20/12/2026 => Perubahan pada baris 416-426
  * Stellarium Remote Control plugin
  * Copyright (C) 2015 Florian Schaukowitsch
  *
